@@ -10,7 +10,7 @@ redirect_from:
 ## An efficient deep reinforcement method for smart particle navigation in complex flows (2026).
 [Lu, X., Liu, J., & Liu, W. (2026). An efficient deep reinforcement method for smart particle navigation in complex flows. ." New Journal of Physics.](https://iopscience.iop.org/article/10.1088/1367-2630/ae3fc4)
 ## A parallel-in-time method based on the Parareal algorithm and High-Order Dynamic Mode Decomposition with applications to fluid simulations (2026)
-[ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0010465526003978)
+[Weifan Liu (2027). “A parallel-in-time method based on the Parareal algorithm and high-order dynamic mode decomposition with applications to fluid simulations.” Computer Physics Communications, 330, 110416.](https://www.sciencedirect.com/science/article/abs/pii/S0010465526003978)
 ## A multigrid method for kernel functions acting on interacting structures with applications to biofluids (2023)
 [Liu, W., & Rostami, M.W. (2023). "A multigrid method for kernel functions acting on interacting structures with applications to biofluids.." Journal of Computational Physics. 494, 112506.](https://www.sciencedirect.com/science/article/abs/pii/S0021999123006010)
 ## Parallel-in-time simulation of biofluids (2022)

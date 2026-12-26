@@ -6,6 +6,12 @@ redirect_from:
 - /md/  
 - /pub_page.html
 ---
+<style>
+  .page__content h2 {
+    font-size: 1.1em;
+  }
+</style>
+
 # Representative papers and preprints
 ## A parallel-in-time method based on the Parareal algorithm and High-Order Dynamic Mode Decomposition with applications to fluid simulations (2027)
 [Weifan Liu (2027). “A parallel-in-time method based on the Parareal algorithm and high-order dynamic mode decomposition with applications to fluid simulations.” Computer Physics Communications, 330, 110416.](https://www.sciencedirect.com/science/article/abs/pii/S0010465526003978)

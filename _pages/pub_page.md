@@ -7,8 +7,16 @@ redirect_from:
 - /pub_page.html
 ---
 <style>
-  .page__content h2 {
-    font-size: 0.9em;
+  .page__title {
+    display: none;
+  }
+
+  .page__content > h1 {
+    font-size: 1.25em;
+  }
+
+  .page__content > h2 {
+    font-size: 1em;
   }
 </style>
 

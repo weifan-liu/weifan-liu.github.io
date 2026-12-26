@@ -8,7 +8,7 @@ redirect_from:
 ---
 <style>
   .page__content h2 {
-    font-size: 1.1em;
+    font-size: 0.9em;
   }
 </style>
 
